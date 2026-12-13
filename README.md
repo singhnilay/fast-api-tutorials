@@ -207,7 +207,7 @@ This repository is a learning portfolio and is evolving as I take on more comple
 I'm open to **backend development internships, software engineering opportunities, and opportunities to collaborate on practical projects**.
 
 - **GitHub:** [@singhnilay](https://github.com/singhnilay)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nilay-pratap-singh/)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ayenilay/)
 
 Feel free to explore the projects or reach out to discuss an opportunity.
 
