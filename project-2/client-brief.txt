@@ -1,0 +1,7 @@
+Learning takeaways from this video : 
+
+- Pydantic "field_validator" for input validation
+- Custom exception classes and exception handlers
+- Post requests with JSON body
+- Difference between path parameters and request bodies
+- Clean error response patterns
